@@ -44,7 +44,17 @@ export const photos = {
   controle: { src: '/photos/controle-prise.jpg', alt: "Contrôle d'une installation" },
   baie: { src: '/photos/baie-informatique.jpg', alt: 'Baie de brassage informatique' },
   reunion: { src: '/photos/salle-reunion.jpg', alt: "Équipement d'une salle de réunion" },
+  jardinBlanc: { src: '/photos/jardin-ambiance-blanc.jpg', alt: 'Jardin et pergola mis en lumière la nuit, en blanc chaud' },
+  jardinMagenta: { src: '/photos/jardin-ambiance-magenta.jpg', alt: 'Le même jardin mis en lumière en magenta' },
+  jardinRouge: { src: '/photos/jardin-ambiance-rouge.jpg', alt: 'Le même jardin mis en lumière en rouge' },
 };
+
+// Mise en valeur des matières : un même jardin, trois ambiances lumineuses.
+export const ambiancesJardin = [
+  { photo: 'jardinBlanc', legende: 'Blanc chaud' },
+  { photo: 'jardinMagenta', legende: 'Magenta' },
+  { photo: 'jardinRouge', legende: 'Rouge' },
+];
 
 export const services = [
   {

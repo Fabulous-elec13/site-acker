@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import AppelAction from '../../components/AppelAction.astro';
 import Partenaire from '../../components/Partenaire.astro';
-import { services, photos } from '../../data/entreprise.js';
+import { services, photos, ambiancesJardin } from '../../data/entreprise.js';
 
 export function getStaticPaths() {
   return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
@@ -28,6 +28,24 @@ const autres = services.filter((s) => s.slug !== service.slug);
     </div>
   </section>
 
+  {service.slug === 'eclairage-led' && (
+    <section class="section">
+      <div class="conteneur">
+        <span class="surtitre">Réalisation</span>
+        <h2>Un jardin, trois ambiances</h2>
+        <p class="doux">Arbres, pergola et terrasse mis en lumière la nuit. La même installation, en trois couleurs.</p>
+        <div class="ambiances">
+          {ambiancesJardin.map((a) => (
+            <figure>
+              <img src={photos[a.photo].src} alt={photos[a.photo].alt} loading="lazy" width="900" height="1125" />
+              <figcaption>{a.legende}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
   {service.slug === 'eclairage-led' && <Partenaire />}
 
   <section class="section section--sombre">
@@ -48,5 +66,9 @@ const autres = services.filter((s) => s.slug !== service.slug);
 </Base>
 
 <style>
+  .ambiances { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 1.5rem; }
+  .ambiances figure { margin: 0; }
+  .ambiances img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--rayon); display: block; }
+  .ambiances figcaption { margin-top: 0.5rem; text-align: center; }
   .photo-service { width: 100%; max-height: 560px; object-fit: cover; border-radius: var(--rayon); }
 </style>
