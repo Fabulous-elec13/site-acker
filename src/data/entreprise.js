@@ -46,9 +46,9 @@ export const photos = {
   reunion: { src: '/photos/salle-reunion.jpg', alt: "Équipement d'une salle de réunion" },
   boutique: { src: '/photos/boutique-niches-led.jpg', alt: 'Boutique de bijoux : niches murales éclairées par des rubans LED intégrés' },
   boutiqueDetail: { src: '/photos/boutique-niches-led-detail.jpg', alt: 'Détail des présentoirs à bijoux mis en valeur par un profilé LED' },
-  jardinBlanc: { src: '/photos/jardin-ambiance-blanc.jpg', alt: 'Jardin et pergola mis en lumière la nuit, en blanc chaud' },
-  jardinMagenta: { src: '/photos/jardin-ambiance-magenta.jpg', alt: 'Le même jardin mis en lumière en magenta' },
-  jardinRouge: { src: '/photos/jardin-ambiance-rouge.jpg', alt: 'Le même jardin mis en lumière en rouge' },
+  jardinBlanc: { src: '/photos/jardin-ambiance-blanc-hd.jpg', alt: 'Jardin et pergola mis en lumière la nuit, en blanc chaud' },
+  jardinMagenta: { src: '/photos/jardin-ambiance-magenta-hd.jpg', alt: 'Le même jardin mis en lumière en magenta' },
+  jardinRouge: { src: '/photos/jardin-ambiance-rouge-hd.jpg', alt: 'Le même jardin mis en lumière en rouge' },
 };
 
 // Mise en valeur des matières : un même jardin, trois ambiances lumineuses.
