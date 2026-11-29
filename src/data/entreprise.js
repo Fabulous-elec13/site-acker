@@ -15,7 +15,7 @@ export const entreprise = {
   instagram: 'https://www.instagram.com/acker.electricite/',
   instagramNom: '@acker.electricite',
   adresse: {
-    rue: '77, route de la Valentine',
+    rue: 'Route de la Valentine',
     codePostal: '13011',
     ville: 'Marseille',
   },
@@ -44,6 +44,8 @@ export const photos = {
   controle: { src: '/photos/controle-prise.jpg', alt: "Contrôle d'une installation" },
   baie: { src: '/photos/baie-informatique.jpg', alt: 'Baie de brassage informatique' },
   reunion: { src: '/photos/salle-reunion.jpg', alt: "Équipement d'une salle de réunion" },
+  boutique: { src: '/photos/boutique-niches-led.jpg', alt: 'Boutique de bijoux : niches murales éclairées par des rubans LED intégrés' },
+  boutiqueDetail: { src: '/photos/boutique-niches-led-detail.jpg', alt: 'Détail des présentoirs à bijoux mis en valeur par un profilé LED' },
   jardinBlanc: { src: '/photos/jardin-ambiance-blanc.jpg', alt: 'Jardin et pergola mis en lumière la nuit, en blanc chaud' },
   jardinMagenta: { src: '/photos/jardin-ambiance-magenta.jpg', alt: 'Le même jardin mis en lumière en magenta' },
   jardinRouge: { src: '/photos/jardin-ambiance-rouge.jpg', alt: 'Le même jardin mis en lumière en rouge' },
@@ -84,7 +86,7 @@ export const services = [
       'Mise en lumière d’une pièce, d’une niche, d’une matière',
       'Éclairage extérieur',
     ],
-    photo: 'niches',
+    photo: 'boutique',
   },
   {
     slug: 'tableau-electrique-mise-aux-normes',
