@@ -15,7 +15,7 @@ export const entreprise = {
   instagram: 'https://www.instagram.com/acker.electricite/',
   instagramNom: '@acker.electricite',
   adresse: {
-    rue: '77, route de la Valentine',
+    rue: 'Route de la Valentine',
     codePostal: '13011',
     ville: 'Marseille',
   },
