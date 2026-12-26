@@ -139,10 +139,10 @@ export const avisGoogle = {
   lienLire: 'https://www.google.com/maps/search/?api=1&query=Acker%20%C3%A9lectricit%C3%A9&query_place_id=ChIJs3jB01UCAWURP2MYXYrZP-w',
   lienEcrire: 'https://g.page/r/CT9jGF2K2T_sEBM/review',
   // Extraits affichés sur le site : seulement après l'accord du client.
-  // Format : { auteur: 'Prénom' (sans le nom), date: 'décembre 2026', etoiles: 5, texte: 'Mots exacts de l’avis' }
+  // Format : { auteur: 'Prénom N.', date: 'décembre 2026', etoiles: 5, texte: 'Mots exacts de l’avis' }
   extraits: [
-    { auteur: 'Jade', date: 'décembre 2026', etoiles: 5, texte: '… le travail est propre et le matériel utilisé est de très bonne qualité.' },
-    { auteur: 'Thom', date: 'décembre 2026', etoiles: 5, texte: 'Le travail de Fabrice a été parfait !' },
-    { auteur: 'Isabelle', date: 'décembre 2026', etoiles: 5, texte: 'Travail sérieux et rapide' },
+    { auteur: 'Jade D.', date: 'décembre 2026', etoiles: 5, texte: '… le travail est propre et le matériel utilisé est de très bonne qualité.' },
+    { auteur: 'Thom T.', date: 'décembre 2026', etoiles: 5, texte: 'Le travail de Fabrice a été parfait !' },
+    { auteur: 'Isabelle S.', date: 'décembre 2026', etoiles: 5, texte: 'Travail sérieux et rapide' },
   ],
 };
