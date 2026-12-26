@@ -16,7 +16,7 @@ const etoiles = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
         {avis.extraits.map((a) => (
           <figure class="carte avis">
             <span class="etoiles" role="img" aria-label={`${a.etoiles} étoiles sur 5`}>{etoiles(a.etoiles)}</span>
-            <blockquote>« {a.texte} »</blockquote>
+            <blockquote>{`«\u00a0${a.texte.replace(/ ([!?;:])/g, '\u00a0$1')}\u00a0»`}</blockquote>
             <figcaption>{a.auteur} · {a.date}</figcaption>
           </figure>
         ))}
