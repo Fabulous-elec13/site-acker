@@ -14,9 +14,8 @@ const citation = (t) => `«\u00a0${t.replace(/ ([!?;:])/g, '\u00a0$1')}\u00a0»`
     <ul class="avis__liste">
       {avis.extraits.map((a) => (
         <li>
-          <span class="etoiles" role="img" aria-label={`${a.etoiles} étoiles sur 5`}>{etoiles(a.etoiles)}</span>
+          <span class="avis__tete"><strong>{a.auteur} :</strong> <span class="etoiles" role="img" aria-label={`${a.etoiles} étoiles sur 5`}>{etoiles(a.etoiles)}</span> <span class="avis__date">{a.date}</span></span>
           <q>{citation(a.texte)}</q>
-          <span class="avis__auteur">{a.auteur} · {a.date}</span>
         </li>
       ))}
     </ul>
@@ -41,9 +40,10 @@ const citation = (t) => `«\u00a0${t.replace(/ ([!?;:])/g, '\u00a0$1')}\u00a0»`
   .etoiles { color: var(--or); letter-spacing: 0.08em; }
   .avis__liste { list-style: none; margin: 0.7rem 0; padding: 0; }
   .avis__liste li { padding: 0.55rem 0; border-top: 1px solid rgba(255, 255, 255, 0.08); line-height: 1.4; }
-  .avis__liste .etoiles { font-size: 0.85rem; margin-right: 0.4rem; }
+  .avis__tete { display: block; }
+  .avis__liste .etoiles { font-size: 0.9rem; margin: 0 0.3rem; }
   .avis__liste q { quotes: none; }
-  .avis__auteur { color: var(--texte-doux); font-size: 0.88rem; white-space: nowrap; }
+  .avis__date { color: var(--texte-doux); font-size: 0.88rem; white-space: nowrap; }
   .avis__liens { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; font-weight: 600; }
   .avis p.avis__mention { margin-top: 0.7rem; font-size: 0.78rem; line-height: 1.45; color: var(--texte-doux); }
 </style>
