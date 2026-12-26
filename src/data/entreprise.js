@@ -130,3 +130,15 @@ export const galerie = [
   'tableauLocal',
   'niches',
 ];
+
+// Avis Google. Note et nombre relevés à la main sur la fiche : les mettre à jour ensemble, avec la date.
+export const avisGoogle = {
+  note: '4,9',
+  nombre: 8,
+  releveLe: '26 décembre 2026',
+  lienLire: 'https://www.google.com/maps/search/?api=1&query=Acker%20%C3%A9lectricit%C3%A9&query_place_id=ChIJs3jB01UCAWURP2MYXYrZP-w',
+  lienEcrire: 'https://g.page/r/CT9jGF2K2T_sEBM/review',
+  // Extraits affichés sur le site : seulement après l'accord du client.
+  // Format : { auteur: 'Prénom N.', date: 'décembre 2026', etoiles: 5, texte: 'Mots exacts de l’avis' }
+  extraits: [],
+};

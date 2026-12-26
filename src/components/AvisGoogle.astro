@@ -1,0 +1,47 @@
+---
+// Note et extraits d'avis Google. Aucun appel à Google : pas de cookie, pas de script.
+import { avisGoogle as avis } from '../data/entreprise.js';
+const etoiles = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
+---
+<section class="section section--sombre" id="avis">
+  <div class="conteneur">
+    <span class="surtitre">Avis Google</span>
+    <h2>Ce que disent mes clients</h2>
+    <p class="note">
+      <strong>{avis.note}<small>/5</small></strong>
+      <span><span class="etoiles" aria-hidden="true">★★★★★</span><br />{avis.nombre} avis sur Google au {avis.releveLe}</span>
+    </p>
+    {avis.extraits.length > 0 && (
+      <div class="grille">
+        {avis.extraits.map((a) => (
+          <figure class="carte avis">
+            <span class="etoiles" role="img" aria-label={`${a.etoiles} étoiles sur 5`}>{etoiles(a.etoiles)}</span>
+            <blockquote>« {a.texte} »</blockquote>
+            <figcaption>{a.auteur} · {a.date}</figcaption>
+          </figure>
+        ))}
+      </div>
+    )}
+    <div class="boutons">
+      <a class="bouton bouton--contour" href={avis.lienLire} target="_blank" rel="noopener">Lire tous les avis</a>
+      <a class="bouton bouton--contour" href={avis.lienEcrire} target="_blank" rel="noopener">Laisser un avis</a>
+    </div>
+    <p class="doux mention">
+      Avis déposés sur Google par les clients. Ni Google ni Acker Électricité ne les vérifient un par un ;
+      Google supprime les faux avis qu'il repère.
+      {avis.extraits.length > 0 && ' Extraits choisis par Acker Électricité, avec l’accord de leurs auteurs.'}
+    </p>
+  </div>
+</section>
+
+<style>
+  #avis { border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .note { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 1.6rem; }
+  .note strong { font-size: 3rem; line-height: 1; }
+  .note small { font-size: 1.2rem; color: var(--texte-doux); font-weight: 600; }
+  .etoiles { color: var(--or); letter-spacing: 0.12em; font-size: 1.2rem; }
+  .avis { margin: 0; }
+  .avis blockquote { margin: 0.6rem 0 0.9rem; font-size: 1.1rem; }
+  .avis figcaption { color: var(--texte-doux); font-size: 0.92rem; }
+  .mention { font-size: 0.85rem; margin: 1.4rem 0 0; }
+</style>
